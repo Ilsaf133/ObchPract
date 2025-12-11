@@ -1,0 +1,473 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #000;
+    background-color: #fff;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+body.menu-open {
+    overflow: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Навигация - обновленная с логотипом слева */
+.main-nav {
+    background-color: #BD957E;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Логотип слева */
+.nav-logo {
+    font-family: 'Acme', sans-serif;
+    font-size: 1.8rem;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo h1 {
+    font-family: 'Acme', sans-serif;
+    font-size: 1.8rem;
+    color: white;
+    margin: 0;
+}
+
+/* Меню справа */
+.nav-menu {
+    display: flex;
+    align-items: center;
+}
+
+.menu-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 24px;
+    padding: 0;
+    z-index: 1001;
+}
+
+.menu-toggle span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: #fff;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.menu-toggle.active span:nth-child(1) {
+    transform: translateY(10.5px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: translateY(-10.5px) rotate(-45deg);
+}
+
+.menu-content {
+    position: fixed;
+    top: 60px;
+    right: -100%;
+    width: 100%;
+    height: calc(100vh - 60px);
+    background-color: #BD957E;
+    transition: right 0.3s ease;
+    overflow-y: auto;
+    z-index: 999;
+}
+
+.menu-content.active {
+    right: 0;
+}
+
+.menu-list {
+    list-style: none;
+    padding: 20px;
+    margin: 0;
+}
+
+.menu-list li {
+    margin-bottom: 15px;
+}
+
+.menu-list a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    transition: color 0.3s;
+}
+
+.menu-list a.active {
+    color: #F2E1D7;
+    font-weight: 600;
+}
+
+.menu-list a:hover {
+    color: #F2E1D7;
+}
+
+/* Убираем логотип из меню на мобильных */
+.menu-list .logo {
+    display: none;
+}
+
+/* Хедер страницы информации */
+.info-header {
+    background-color: #BD957E;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.info-title {
+    font-family: 'Acme', sans-serif;
+    font-size: 3rem;
+    color: #000;
+    margin: 0;
+}
+
+/* Общие стили секций */
+.section-title {
+    font-family: 'Acme', sans-serif;
+    font-size: 2.5rem;
+    color: #000;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.red-text {
+    color: #ff0000;
+    font-weight: 600;
+}
+
+/* Секция усыновления */
+.adoption-section {
+    padding: 40px 0;
+}
+
+.important-text {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Сетка документов - 3 в первой строке, 2 во второй */
+.documents-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.document-card {
+    background-color: #F2E1D7;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.document-card:hover {
+    transform: translateY(-5px);
+}
+
+.document-image {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.document-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.document-content {
+    padding: 20px;
+    text-align: center;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.document-content h3 {
+    font-family: 'Acme', sans-serif;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.document-content p {
+    color: #555;
+    font-size: 1rem;
+}
+
+/* Секция ухода */
+.care-section {
+    padding: 40px 0;
+    background-color: #f9f9f9;
+}
+
+.care-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.care-content p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.care-list {
+    margin: 20px 0 30px 40px;
+    list-style-type: none;
+}
+
+.care-list li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 25px;
+}
+
+.care-list li:before {
+    content: "•";
+    color: #BD957E;
+    font-size: 1.5rem;
+    position: absolute;
+    left: 0;
+    top: -2px;
+}
+
+.important-note {
+    background-color: #F2E1D7;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 40px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.important-note h3 {
+    font-family: 'Acme', sans-serif;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.important-note p {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+}
+
+/* Футер */
+.main-footer {
+    background-color: #BD957E;
+    padding: 40px 0;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.footer-image {
+    width: 100%;
+}
+
+.footer-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.footer-info {
+    text-align: center;
+}
+
+.footer-logo {
+    font-family: 'Acme', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.contact-info strong {
+    color: #000;
+}
+
+/* Десктопная версия */
+@media (min-width: 441px) {
+    .menu-toggle {
+        display: none;
+    }
+    
+    .menu-content {
+        position: static;
+        width: auto;
+        height: auto;
+        background-color: transparent;
+        right: 0;
+        transition: none;
+        display: block !important;
+    }
+    
+    .menu-list {
+        display: flex;
+        padding: 0;
+        gap: 20px;
+        align-items: center;
+    }
+    
+    .menu-list li {
+        margin-bottom: 0;
+    }
+    
+    .menu-list a {
+        border-bottom: none;
+        padding: 5px 0;
+        font-size: 16px;
+    }
+    
+    .documents-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    /* Для второй строки - только 2 карточки */
+    .document-card:nth-child(4) {
+        grid-column: 1;
+    }
+    
+    .document-card:nth-child(5) {
+        grid-column: 2;
+    }
+    
+    /* Если нужно, чтобы последние две карточки были по центру, можно раскомментировать:
+    .document-card:nth-child(4) {
+        grid-column: 1;
+        justify-self: end;
+    }
+    
+    .document-card:nth-child(5) {
+        grid-column: 3;
+        justify-self: start;
+    }
+    */
+    
+    .footer-content {
+        flex-direction: row;
+        align-items: center;
+    }
+    
+    .footer-image {
+        width: 40%;
+    }
+    
+    .footer-info {
+        width: 60%;
+        text-align: left;
+        padding-left: 40px;
+    }
+}
+
+/* Мобильная версия (ширина до 440px) */
+@media (max-width: 440px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .info-title {
+        font-size: 2.2rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .documents-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .document-image {
+        height: 150px;
+    }
+    
+    .document-content h3 {
+        font-size: 1.2rem;
+    }
+    
+    .footer-logo {
+        font-size: 1.8rem;
+    }
+    
+    .important-text {
+        font-size: 1.1rem;
+    }
+}
+
+/* Планшетная версия */
+@media (min-width: 441px) and (max-width: 768px) {
+    .documents-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .document-card:nth-child(4),
+    .document-card:nth-child(5) {
+        grid-column: auto;
+    }
+}

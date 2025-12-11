@@ -1,0 +1,538 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #000;
+    background-color: #fff;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+body.menu-open {
+    overflow: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Навигация - обновленная с логотипом слева */
+.main-nav {
+    background-color: #BD957E;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Логотип слева */
+.nav-logo {
+    font-family: 'Acme', sans-serif;
+    font-size: 1.8rem;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo h1 {
+    font-family: 'Acme', sans-serif;
+    font-size: 1.8rem;
+    color: white;
+    margin: 0;
+}
+
+/* Меню справа */
+.nav-menu {
+    display: flex;
+    align-items: center;
+}
+
+.menu-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 24px;
+    padding: 0;
+    z-index: 1001;
+}
+
+.menu-toggle span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: #fff;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.menu-toggle.active span:nth-child(1) {
+    transform: translateY(10.5px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: translateY(-10.5px) rotate(-45deg);
+}
+
+.menu-content {
+    position: fixed;
+    top: 60px;
+    right: -100%;
+    width: 100%;
+    height: calc(100vh - 60px);
+    background-color: #BD957E;
+    transition: right 0.3s ease;
+    overflow-y: auto;
+    z-index: 999;
+}
+
+.menu-content.active {
+    right: 0;
+}
+
+.menu-list {
+    list-style: none;
+    padding: 20px;
+    margin: 0;
+}
+
+.menu-list li {
+    margin-bottom: 15px;
+}
+
+.menu-list a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    transition: color 0.3s;
+}
+
+.menu-list a.active {
+    color: #F2E1D7;
+    font-weight: 600;
+}
+
+.menu-list a:hover {
+    color: #F2E1D7;
+}
+
+/* Убираем логотип из меню на мобильных */
+.menu-list .logo {
+    display: none;
+}
+
+/* Хедер страницы помощи */
+.help-header {
+    background-color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.help-title {
+    font-family: 'Acme', sans-serif;
+    font-size: 3rem;
+    color: #000;
+    margin: 0;
+}
+
+/* Общие стили секций */
+.section-title {
+    font-family: 'Acme', sans-serif;
+    font-size: 2.5rem;
+    color: #000;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.red-text {
+    color: #ff0000;
+    font-weight: 600;
+}
+
+/* Секция волонтерства */
+.volunteer-section {
+    padding: 40px 0;
+}
+
+.volunteer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.volunteer-text {
+    flex: 1;
+}
+
+.volunteer-text p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+.how-to-volunteer {
+    margin-top: 30px;
+}
+
+.how-to-volunteer h3 {
+    font-family: 'Acme', sans-serif;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.volunteer-steps {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.volunteer-steps li {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+.underlined-link {
+    text-decoration: underline;
+    color: #000;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.underlined-link:hover {
+    color: #BD957E;
+}
+
+.volunteer-image {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.volunteer-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Секция галереи */
+.gallery-section {
+    padding: 40px 0;
+    background-color: #f9f9f9;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.gallery-item {
+    background-color: #F2E1D7;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-image {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.gallery-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gallery-caption {
+    padding: 20px;
+    text-align: center;
+}
+
+.gallery-caption p {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #000;
+    margin: 0;
+}
+
+/* Секция пожертвований */
+.donation-section {
+    padding: 40px 0;
+}
+
+.donation-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.donation-form {
+    background-color: #F2E1D7;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.donation-form h3 {
+    font-family: 'Acme', sans-serif;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #000;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #000;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    background-color: white;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #BD957E;
+}
+
+.donation-note {
+    color: #ff0000;
+    font-weight: 600;
+    margin: 20px 0;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.donation-address {
+    color: #000;
+    margin-bottom: 25px;
+    text-align: center;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.donation-btn {
+    display: block;
+    width: 100%;
+    background-color: #BD957E;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.donation-btn:hover {
+    background-color: #a87f68;
+}
+
+/* Футер */
+.main-footer {
+    background-color: #BD957E;
+    padding: 40px 0;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.footer-image {
+    width: 100%;
+}
+
+.footer-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.footer-info {
+    text-align: center;
+}
+
+.footer-logo {
+    font-family: 'Acme', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.contact-info strong {
+    color: #000;
+}
+
+/* Десктопная версия */
+@media (min-width: 441px) {
+    .menu-toggle {
+        display: none;
+    }
+    
+    .menu-content {
+        position: static;
+        width: auto;
+        height: auto;
+        background-color: transparent;
+        right: 0;
+        transition: none;
+        display: block !important;
+    }
+    
+    .menu-list {
+        display: flex;
+        padding: 0;
+        gap: 20px;
+        align-items: center;
+    }
+    
+    .menu-list li {
+        margin-bottom: 0;
+    }
+    
+    .menu-list a {
+        border-bottom: none;
+        padding: 5px 0;
+        font-size: 16px;
+    }
+    
+    .volunteer-content {
+        flex-direction: row;
+        align-items: center;
+    }
+    
+    .volunteer-text {
+        padding-right: 40px;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .footer-content {
+        flex-direction: row;
+        align-items: center;
+    }
+    
+    .footer-image {
+        width: 40%;
+    }
+    
+    .footer-info {
+        width: 60%;
+        text-align: left;
+        padding-left: 40px;
+    }
+}
+
+/* Мобильная версия (ширина до 440px) */
+@media (max-width: 440px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .help-title {
+        font-size: 2.2rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .how-to-volunteer h3 {
+        font-size: 1.5rem;
+    }
+    
+    .volunteer-steps {
+        margin-left: 15px;
+    }
+    
+    .volunteer-steps li {
+        font-size: 1rem;
+    }
+    
+    .gallery-image {
+        height: 200px;
+    }
+    
+    .donation-form {
+        padding: 20px;
+    }
+    
+    .footer-logo {
+        font-size: 1.8rem;
+    }
+}
+
+/* Планшетная версия */
+@media (min-width: 441px) and (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .gallery-item:last-child {
+        grid-column: span 2;
+        max-width: 400px;
+        justify-self: center;
+    }
+}

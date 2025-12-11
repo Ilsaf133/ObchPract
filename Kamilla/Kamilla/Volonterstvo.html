@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>♡Schappy Paws - Помощь и волонтерство</title>
+    <link rel="stylesheet" href="Volonterstvo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Acme&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <h1>♡Schappy Paws</h1>
+            </a>
+            
+            <div class="nav-menu">
+                <button class="menu-toggle" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <div class="menu-content">
+                    <ul class="menu-list">
+                        <li><a href="Main.html">Главная</a></li>
+                        <li><a href="Cats.html">Коты</a></li>
+                        <li><a href="Dogs.html">Собаки</a></li>
+                        <li><a href="Catalog.html">Каталог</a></li>
+                        <li><a href="Cart.html">Корзина</a></li>
+                        <li><a href="Info.html">Информация</a></li>
+                        <li><a href="Save.html" class="active">Помощь</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="help-header">
+        <div class="container">
+            <h1 class="help-title">Волонтерство</h1>
+        </div>
+    </header>
+
+    <main>
+        <section class="volunteer-section">
+            <div class="container">
+                <div class="volunteer-content">
+                    <div class="volunteer-text">
+                        <p>Волонтеры - неравнодушные граждане, которые безвозмездно участвуют в благотворительности, не рассчитывая на денежное вознаграждение. Они откладывают свои личные дела, вкладывают силы и применяют свои умения, чтобы оказать поддержку тем, кто в ней нуждается (в нашем случае животные).</p>
+                        
+                        <div class="how-to-volunteer">
+                            <h3>Как стать волонтёром</h3>
+                            <ol class="volunteer-steps">
+                                <li>
+                                    <span>Войдите на </span>
+                                    <a href="https://esia.gosuslugi.ru/login/" target="_blank" class="underlined-link">Госуслуги</a>
+                                    <span> под своей учётной записью</span>
+                                </li>
+                                <li>
+                                    <span>Перейдите на главную страницу </span>
+                                    <a href="https://www.gosuslugi.ru/molodym" target="_blank" class="underlined-link">«Навигатора возможностей»</a>
+                                </li>
+                                <li>Выберите в меню категорию «Волонтёрство». Появится список всех доступных программ для волонтёров</li>
+                                <li>Выберите интересующую программу и ознакомьтесь с информацией</li>
+                                <li>Нажмите «Перейти и зарегистрироваться»</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="volunteer-image">
+                        <img src="Images/vol.png" alt="Волонтерство">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Наши волонтеры в действии</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="gallery-image">
+                            <img src="Images/ourVol.png" alt="Наши волонтеры на выставке собак">
+                        </div>
+                        <div class="gallery-caption">
+                            <p>Наши волонтеры на выставке собак</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <div class="gallery-image">
+                            <img src="Images/saveKitten.png" alt="Спасли котенка от злых собак">
+                        </div>
+                        <div class="gallery-caption">
+                            <p>Спасли котенка от злых собак</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <div class="gallery-image">
+                            <img src="Images/Training.png" alt="Волонтеры тренируют собачек">
+                        </div>
+                        <div class="gallery-caption">
+                            <p>Волонтеры тренируют собачек</p>
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+            </div>
+        </section>
+
+        <section class="donation-section">
+            <div class="container">
+                <h2 class="section-title">Помочь животным</h2>
+                <div class="donation-content">
+                    <form class="donation-form">
+                        <h3>Введите данные</h3>
+                        <div class="form-group">
+                            <label for="name">Имя:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Телефон:</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="amount">Сумма:</label>
+                            <input type="number" id="amount" name="amount" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Дата:</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <p class="donation-note">Все средства направляются на корм/лекарства/одежду котятам и щенкам</p>
+                        <p class="donation-address">Так же какие-то средства Вы можете принести по адресу Побежимова 47а</p>
+                        <button type="submit" class="donation-btn">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-image">
+                    <img src="Images/building1.png" alt="Наш приют">
+                </div>
+                <div class="footer-info">
+                    <h2 class="footer-logo">♡Schappy Paws</h2>
+                    <div class="contact-info">
+                        <p><strong>Номер:</strong> +79393068837</p>
+                        <p><strong>Адрес:</strong> Казань, Побежимова 47а</p>
+                        <p><strong>Время работы:</strong></p>
+                        <p>Пн-Сб 12:00-20:00</p>
+                        <p>Вскр: 12:00-18:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const menuContent = document.querySelector('.menu-content');
+            const body = document.body;
+            
+            menuToggle.addEventListener('click', function() {
+                menuContent.classList.toggle('active');
+                menuToggle.classList.toggle('active');
+                body.classList.toggle('menu-open');
+            });
+            
+            const menuLinks = document.querySelectorAll('.menu-list a');
+            menuLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    menuContent.classList.remove('active');
+                    menuToggle.classList.remove('active');
+                    body.classList.remove('menu-open');
+                });
+            });
+            
+            document.addEventListener('click', function(event) {
+                if (!event.target.closest('.main-nav') && menuContent.classList.contains('active')) {
+                    menuContent.classList.remove('active');
+                    menuToggle.classList.remove('active');
+                    body.classList.remove('menu-open');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

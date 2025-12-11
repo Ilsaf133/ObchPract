@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>♡Schappy Paws - Корзина</title>
+    <link rel="stylesheet" href="Cart.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Acme&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <h1>♡Schappy Paws</h1>
+            </a>
+            
+            <div class="nav-menu">
+                <button class="menu-toggle" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <div class="menu-content">
+                    <ul class="menu-list">
+                        <li><a href="Main.html">Главная</a></li>
+                        <li><a href="Cats.html">Коты</a></li>
+                        <li><a href="Dogs.html">Собаки</a></li>
+                        <li><a href="Catalog.html">Каталог</a></li>
+                        <li><a href="Cart.html">Корзина</a></li>
+                        <li><a href="Info.html">Информация</a></li>
+                        <li><a href="Save.html" class="active">Помощь</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="cart-section">
+            <div class="container">
+                <h1 class="cart-title">Корзина</h1>
+                
+                <div class="cart-items">
+                    <!-- Товар 1: Интерактивная игрушечная мышь -->
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="Images/gameMouse.png" alt="Интерактивная игрушечная мышь">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-name">Интерактивная игрушечная мышь</h3>
+                            <p class="item-quantity">1 шт.</p>
+                        </div>
+                        <div class="item-price-section">
+                            <p class="item-price">550Р</p>
+                            <div class="quantity-controls">
+                                <span class="quantity-btn">-</span>
+                                <span class="quantity-value">1</span>
+                                <span class="quantity-btn">+</span>
+                            </div>
+                            <a class="edit-btn">Изменить</a>
+                        </div>
+                    </div>
+
+                    <!-- Товар 2: Догонялка -->
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="Images/dogonyalka.png" alt="Догонялка">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-name">Догонялка</h3>
+                            <p class="item-quantity">1 шт.</p>
+                        </div>
+                        <div class="item-price-section">
+                            <p class="item-price">1 199Р</p>
+                            <div class="quantity-controls">
+                                <span class="quantity-btn">-</span>
+                                <span class="quantity-value">1</span>
+                                <span class="quantity-btn">+</span>
+                            </div>
+                            <a class="edit-btn">Изменить</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Блок "Добавить к заказу?" -->
+                <div class="add-to-order-section">
+                    <h2 class="add-to-order-title">Добавить к заказу?</h2>
+                    
+                    <div class="add-to-order-items">
+                        <div class="add-to-order-item">
+                            <div class="add-item-image">
+                                <img src="Images/mintIgra.png" alt="Игрушка с мятой">
+                            </div>
+                            <div class="add-item-details">
+                                <h3 class="add-item-name">Игрушка с мятой</h3>
+                                <p class="add-item-price">1000 Р</p>
+                            </div>
+                        </div>
+                        
+                        <div class="add-to-order-item">
+                            <div class="add-item-image">
+                                <img src="Images/ball.png" alt="Мяч">
+                            </div>
+                            <div class="add-item-details">
+                                <h3 class="add-item-name">Мяч Frame 29</h3>
+                                <p class="add-item-price">499 Р</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="checkout-section">
+                        <div class="total-section">
+                            <p class="total-text">Всего: 1 749Р</p>
+                        </div>
+                        <a class="pay-btn">Оплатить</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="order-form-section">
+            <div class="container">
+                <h2 class="form-title">Введите данные</h2>
+                <form class="order-form">
+                    <div class="form-group">
+                        <label for="name">Имя:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон:</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Адрес:</label>
+                        <input type="text" id="address" name="address" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Дата:</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <button type="submit" class="submit-btn">Оформить заказ</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-image">
+                    <img src="Images/building1.png" alt="Наш приют">
+                </div>
+                <div class="footer-info">
+                    <h2 class="footer-logo">♡Schappy Paws</h2>
+                    <div class="contact-info">
+                        <p><strong>Номер:</strong> +79393068837</p>
+                        <p><strong>Адрес:</strong> Казань, Побежимова 47а</p>
+                        <p><strong>Время работы:</strong></p>
+                        <p>Пн-Сб 12:00-20:00</p>
+                        <p>Вскр: 12:00-18:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const menuContent = document.querySelector('.menu-content');
+            const body = document.body;
+            
+            menuToggle.addEventListener('click', function() {
+                menuContent.classList.toggle('active');
+                menuToggle.classList.toggle('active');
+                body.classList.toggle('menu-open');
+            });
+            
+            const menuLinks = document.querySelectorAll('.menu-list a');
+            menuLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    menuContent.classList.remove('active');
+                    menuToggle.classList.remove('active');
+                    body.classList.remove('menu-open');
+                });
+            });
+            
+            document.addEventListener('click', function(event) {
+                if (!event.target.closest('.main-nav') && menuContent.classList.contains('active')) {
+                    menuContent.classList.remove('active');
+                    menuToggle.classList.remove('active');
+                    body.classList.remove('menu-open');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
